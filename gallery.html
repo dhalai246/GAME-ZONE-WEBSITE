@@ -1,0 +1,181 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Gallery | GAME ZONE 🎮</title>
+<!-- Google Fonts: Orbitron for gaming titles & Rajdhani for body text -->
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@500;700;900&amp;family=Rajdhani:wght@500;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="style.css" rel="stylesheet"/>
+</head>
+<body>
+<!-- ==============================================
+         1. HEADER & NAVIGATION BAR
+    =============================================== -->
+<header class="header">
+<div class="nav-container">
+<a class="logo" href="home.html">
+<span class="logo-icon">🎮</span>
+<span class="logo-text">GAME<span class="neon-highlight">ZONE</span></span>
+</a>
+<!-- Interactive Navigation Bar -->
+<nav class="navbar" id="primary-navbar">
+<ul class="nav-menu">
+<li><a class="nav-link" href="home.html">Home</a></li>
+<li><a class="nav-link" href="about.html">About</a></li>
+<li><a class="nav-link" href="divisions.html">Divisions</a></li>
+<li><a class="nav-link" href="games.html">Games</a></li>
+<li><a class="nav-link active" href="gallery.html">Gallery</a></li>
+<li><a class="nav-link" href="contact.html">Contact</a></li>
+<li><a class="nav-btn nav-btn-outline" href="login.html">Login</a></li>
+<li><a class="nav-btn nav-btn-solid" href="register.html">Register</a></li>
+</ul>
+</nav>
+<div class="nav-actions">
+<button aria-label="Search Game Zone" class="nav-util-btn" id="search-open-btn" type="button">
+<span>🔍</span><span class="nav-util-label">Search</span>
+</button>
+<button aria-label="Toggle Light/Dark Mode" aria-pressed="false" class="nav-util-btn" id="theme-toggle" type="button">
+<span class="theme-icon">☀️</span><span class="nav-util-label">Light</span>
+</button>
+<button aria-controls="primary-navbar" aria-expanded="false" aria-label="Toggle Navigation Menu" class="nav-toggle-btn" id="nav-toggle-btn" type="button">
+<span></span>
+<span></span>
+<span></span>
+</button>
+</div>
+</div>
+</header>
+<main>
+<!-- ==============================================
+             6. GALLERY / IMAGES SECTION
+        =============================================== -->
+<section class="section gallery-section" id="gallery">
+<div class="container">
+<div class="section-header">
+<span class="section-tag">VISUAL SHOWCASE</span>
+<h2 class="section-title">GAME <span class="neon-cyan">GALLERY</span></h2>
+<div class="title-bar cyan-bar"></div>
+<p class="section-desc">
+                        Immerse yourself in neon aesthetics, high-end PC battle stations, pro esports setups, and controllers.
+                    </p>
+</div>
+<!-- Interactive Gallery Image Slider -->
+<div aria-label="Featured Gallery Slider" class="gallery-slider">
+<button aria-label="Previous Slide" class="slider-arrow slider-prev" id="slider-prev" type="button">‹</button>
+<div class="slider-viewport">
+<div class="slider-track" id="slider-track"></div>
+</div>
+<button aria-label="Next Slide" class="slider-arrow slider-next" id="slider-next" type="button">›</button>
+<div class="slider-bar">
+<div class="slider-dots" id="slider-dots"></div>
+<div class="slider-controls">
+<span class="slider-counter" id="slider-counter">1 / 6</span>
+<button class="slider-autoplay-btn" id="slider-autoplay" type="button">⏸ Pause</button>
+</div>
+</div>
+</div>
+<div class="gallery-grid">
+<!-- Image 1 -->
+<div class="gallery-item">
+<img alt="RGB Gaming Setup with dual monitors and mechanical keyboard" class="gallery-img" src="images/battlestation.svg"/>
+<div class="gallery-overlay">
+<span class="gallery-icon">🖥️</span>
+<h4 class="gallery-title">RGB Battlestation</h4>
+<p class="gallery-tag">PC Gaming</p>
+</div>
+</div>
+<!-- Image 2 -->
+<div class="gallery-item">
+<img alt="Next-generation wireless game controller in dark setting" class="gallery-img" src="images/controller.svg"/>
+<div class="gallery-overlay">
+<span class="gallery-icon">🎮</span>
+<h4 class="gallery-title">Next-Gen Controller</h4>
+<p class="gallery-tag">Hardware</p>
+</div>
+</div>
+<!-- Image 3 -->
+<div class="gallery-item">
+<img alt="Esports arena competition with spectators and neon lighting" class="gallery-img" src="images/esports.svg"/>
+<div class="gallery-overlay">
+<span class="gallery-icon">🏆</span>
+<h4 class="gallery-title">Esports Arena</h4>
+<p class="gallery-tag">Tournaments</p>
+</div>
+</div>
+<!-- Image 4 -->
+<div class="gallery-item">
+<img alt="High speed racing game cockpit steering wheel setup" class="gallery-img" src="images/racing-cockpit.svg"/>
+<div class="gallery-overlay">
+<span class="gallery-icon">🏎️</span>
+<h4 class="gallery-title">Sim Racing Cockpit</h4>
+<p class="gallery-tag">Simulation</p>
+</div>
+</div>
+<!-- Image 5 -->
+<div class="gallery-item">
+<img alt="Futuristic neon cyber character art" class="gallery-img" src="images/cyber-warrior.svg"/>
+<div class="gallery-overlay">
+<span class="gallery-icon">⚡</span>
+<h4 class="gallery-title">Cyber Warrior</h4>
+<p class="gallery-tag">Game Art</p>
+</div>
+</div>
+<!-- Image 6 -->
+<div class="gallery-item">
+<img alt="Console gaming system with games and glowing accessories" class="gallery-img" src="images/console-lounge.svg"/>
+<div class="gallery-overlay">
+<span class="gallery-icon">🕹️</span>
+<h4 class="gallery-title">Console Lounge</h4>
+<p class="gallery-tag">Living Room Gear</p>
+</div>
+</div>
+</div>
+</div>
+</section>
+</main>
+<!-- ==============================================
+         10. FOOTER
+    =============================================== -->
+<footer class="footer">
+<div class="container footer-content">
+<div class="footer-brand">
+<a class="logo" href="home.html">
+<span class="logo-icon">🎮</span>
+<span class="logo-text">GAME<span class="neon-highlight">ZONE</span></span>
+</a>
+<p class="footer-tagline">Play. Explore. Compete.</p>
+<p class="footer-subtext">The ultimate digital destination for all gamers.</p>
+</div>
+<div class="footer-nav">
+<h4 class="footer-heading">Quick Links</h4>
+<ul class="footer-links">
+<li><a href="home.html">Home</a></li>
+<li><a href="about.html">About</a></li>
+<li><a href="divisions.html">Divisions</a></li>
+<li><a href="games.html">Games</a></li>
+<li><a href="gallery.html">Gallery</a></li>
+<li><a href="contact.html">Contact</a></li>
+</ul>
+</div>
+<div class="footer-project-info">
+<h4 class="footer-heading">Project Submission</h4>
+<p class="project-tag">Designed for Website Development Project</p>
+<p class="tech-spec">Built with <strong>HTML5, CSS3 &amp; JavaScript</strong></p>
+<div class="footer-status">
+<span class="status-indicator"></span> Interactive JS Enabled
+                </div>
+</div>
+</div>
+<div class="footer-bottom">
+<div class="container bottom-flex">
+<p class="copyright">© 2026 Game Zone. All Rights Reserved.</p>
+<p class="footer-note">Designed with ❤️ for Web Development Practical &amp; Assignment</p>
+</div>
+</div>
+</footer>
+<script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 400" width="100%" height="100%">
+  <defs>
+    <linearGradient id="nfs-bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#1f0219"/>
+      <stop offset="50%" stop-color="#3b0530"/>
+      <stop offset="100%" stop-color="#140210"/>
+    </linearGradient>
+    <linearGradient id="nfs-speed" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="transparent"/>
+      <stop offset="50%" stop-color="#00ffff"/>
+      <stop offset="100%" stop-color="#ff00cc"/>
+    </linearGradient>
+  </defs>
+  <rect width="600" height="400" fill="url(#nfs-bg)"/>
+
+  <!-- High Speed Motion Streaks -->
+  <g stroke="url(#nfs-speed)" stroke-width="3" opacity="0.4">
+    <line x1="-50" y1="90" x2="450" y2="90"/>
+    <line x1="120" y1="120" x2="650" y2="120"/>
+    <line x1="-20" y1="170" x2="380" y2="170"/>
+    <line x1="200" y1="210" x2="650" y2="210"/>
+    <line x1="50" y1="240" x2="520" y2="240"/>
+  </g>
+
+  <!-- Supercar Silhouette with Glowing Headlights & Underglow -->
+  <g transform="translate(300, 185)">
+    <!-- Neon Underglow -->
+    <ellipse cx="0" cy="50" rx="170" ry="18" fill="#ff00cc" opacity="0.4"/>
+    
+    <!-- Car Body -->
+    <path d="M -160 40 C -150 25 -130 18 -90 12 C -50 -10 -10 -35 50 -35 C 90 -35 120 -15 145 15 C 160 22 170 30 170 42 L -160 42 Z" fill="#0d010c" stroke="#ff00cc" stroke-width="2"/>
+    
+    <!-- Windshield & Cockpit -->
+    <path d="M -40 10 C -10 -8 20 -25 60 -25 C 85 -25 105 -10 120 10 Z" fill="#00ffff" opacity="0.6"/>
+
+    <!-- Headlight Beam Streaks -->
+    <polygon points="140,25 300,0 300,60 140,35" fill="rgba(0, 255, 255, 0.25)"/>
+    <polygon points="-140,28 -300,10 -300,50 -140,32" fill="rgba(255, 0, 100, 0.3)"/>
+
+    <!-- Glowing Wheels -->
+    <circle cx="-100" cy="42" r="22" fill="#050005" stroke="#00ffff" stroke-width="3"/>
+    <circle cx="-100" cy="42" r="10" fill="#ff00cc"/>
+    <circle cx="110" cy="42" r="22" fill="#050005" stroke="#00ffff" stroke-width="3"/>
+    <circle cx="110" cy="42" r="10" fill="#ff00cc"/>
+  </g>
+
+  <!-- Category Badge -->
+  <rect x="24" y="24" width="95" height="28" rx="6" fill="rgba(157, 0, 255, 0.85)"/>
+  <text x="71" y="43" font-family="'Orbitron', sans-serif" font-size="12" font-weight="900" fill="#ffffff" text-anchor="middle" letter-spacing="1">RACING</text>
+
+  <!-- Main Game Branding -->
+  <rect x="150" y="325" width="300" height="52" rx="10" fill="rgba(20, 2, 16, 0.85)" stroke="#ff00cc" stroke-width="2"/>
+  <text x="300" y="352" font-family="'Orbitron', sans-serif" font-size="20" font-weight="900" fill="#ffffff" text-anchor="middle" letter-spacing="2">NEED FOR SPEED</text>
+  <text x="300" y="369" font-family="'Rajdhani', sans-serif" font-size="13" font-weight="700" fill="#ff00cc" text-anchor="middle" letter-spacing="3">NITROUS STREET RACING</text>
+</svg>

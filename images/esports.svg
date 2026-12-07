@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 400" width="100%" height="100%">
+  <defs>
+    <linearGradient id="esp-bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#051710"/>
+      <stop offset="50%" stop-color="#0b3826"/>
+      <stop offset="100%" stop-color="#02120b"/>
+    </linearGradient>
+  </defs>
+  <rect width="600" height="400" fill="url(#esp-bg)"/>
+  <polygon points="120,0 200,400 160,400 60,0" fill="#00ff88" opacity="0.2"/>
+  <polygon points="480,0 400,400 440,400 540,0" fill="#00ffff" opacity="0.2"/>
+  <path d="M 260 90 L 340 90 L 330 150 C 330 180 270 180 270 150 Z" fill="#fcee0a"/>
+  <polygon points="285,175 315,175 320,210 280,210" fill="#fcee0a"/>
+  <rect x="260" y="210" width="80" height="20" rx="4" fill="#fcee0a"/>
+  <rect x="150" y="325" width="300" height="50" rx="10" fill="rgba(5,23,16,0.9)" stroke="#00ff88" stroke-width="2"/>
+  <text x="300" y="352" font-family="'Orbitron', sans-serif" font-size="18" font-weight="900" fill="#ffffff" text-anchor="middle" letter-spacing="2">ESPORTS ARENA</text>
+  <text x="300" y="368" font-family="'Rajdhani', sans-serif" font-size="13" font-weight="700" fill="#00ff88" text-anchor="middle" letter-spacing="3">CHAMPIONSHIP TOURNAMENTS</text>
+</svg>

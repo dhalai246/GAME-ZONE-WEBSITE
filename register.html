@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Register | GAME ZONE 🎮</title>
+<!-- Google Fonts: Orbitron for gaming titles & Rajdhani for body text -->
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@500;700;900&amp;family=Rajdhani:wght@500;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="style.css" rel="stylesheet"/>
+</head>
+<body>
+<button aria-label="Toggle Light/Dark Mode" aria-pressed="false" class="nav-util-btn floating-theme-toggle js-theme-toggle" id="theme-toggle" type="button">
+<span class="theme-icon">☀️</span><span class="nav-util-label">Light</span>
+</button>
+<main>
+<!-- ==============================================
+             9. AUTH SECTION: REGISTRATION
+        =============================================== -->
+<section class="section auth-section auth-page">
+<div class="container">
+<div class="auth-single-wide">
+<!-- 9. REGISTRATION SECTION -->
+<div class="auth-card" id="registration">
+<div class="auth-header">
+<span class="auth-icon">🚀</span>
+<h2 class="auth-title">JOIN <span class="neon-pink">GAME ZONE</span></h2>
+<p class="auth-subtitle">Create your free gamer profile &amp; join the league</p>
+</div>
+<form action="home.html" class="auth-form" id="register-form" method="post" novalidate="">
+<div aria-live="polite" class="auth-status-banner" id="register-status" role="status"></div>
+<div class="form-row">
+<div class="form-group">
+<label for="reg-fullname">Full Name <span class="req">*</span></label>
+<input class="form-control" id="reg-fullname" name="fullname" placeholder="e.g. Alex Morgan" required="" type="text"/>
+<span class="field-error"></span>
+</div>
+<div class="form-group">
+<label for="reg-username">Username <span class="req">*</span></label>
+<input class="form-control" id="reg-username" name="username" placeholder="e.g. CyberKnight99" required="" type="text"/>
+<span class="field-error"></span>
+</div>
+</div>
+<div class="form-row">
+<div class="form-group">
+<label for="reg-email">Email Address <span class="req">*</span></label>
+<input class="form-control" id="reg-email" name="email" placeholder="e.g. alex@example.com" required="" type="email"/>
+<span class="field-error"></span>
+</div>
+<div class="form-group">
+<label for="reg-mobile">Mobile Number <span class="req">*</span></label>
+<input class="form-control" id="reg-mobile" name="mobile" placeholder="e.g. +1 555 123 4567" required="" type="tel"/>
+<span class="field-error"></span>
+</div>
+</div>
+<div class="form-row">
+<div class="form-group">
+<label for="reg-password">Password <span class="req">*</span></label>
+<div class="input-wrapper">
+<input class="form-control" id="reg-password" name="password" placeholder="At least 8 characters" required="" type="password"/>
+<button aria-label="Show password" class="toggle-password" data-target="reg-password" type="button">👁️</button>
+</div>
+<div class="password-strength">
+<div class="strength-bars" id="strength-bars">
+<span class="strength-bar"></span>
+<span class="strength-bar"></span>
+<span class="strength-bar"></span>
+<span class="strength-bar"></span>
+</div>
+<div class="strength-meta">
+<span>8+ chars, A-Z, a-z, 0-9</span>
+<span class="strength-label" id="strength-text">Enter password</span>
+</div>
+</div>
+<span class="field-error"></span>
+</div>
+<div class="form-group">
+<label for="reg-confirm">Confirm Password <span class="req">*</span></label>
+<div class="input-wrapper">
+<input class="form-control" id="reg-confirm" name="confirm_password" placeholder="Re-type password" required="" type="password"/>
+<button aria-label="Show password" class="toggle-password" data-target="reg-confirm" type="button">👁️</button>
+</div>
+<span class="field-error"></span>
+</div>
+</div>
+<div class="form-row">
+<div class="form-group">
+<label for="reg-dob">Date of Birth <span class="req">*</span></label>
+<input class="form-control" id="reg-dob" name="dob" required="" type="date"/>
+<span class="field-error"></span>
+</div>
+<div class="form-group">
+<label for="reg-category">Favorite Game Category <span class="req">*</span></label>
+<select class="form-control form-select" id="reg-category" name="fav_category" required="">
+<option disabled="" selected="" value="">Select category...</option>
+<option value="Action">⚔️ Action</option>
+<option value="Racing">🏎️ Racing</option>
+<option value="Sports">⚽ Sports</option>
+<option value="Adventure">🧙 Adventure</option>
+<option value="Strategy">🧠 Strategy</option>
+</select>
+<span class="field-error"></span>
+</div>
+</div>
+<!-- Gender Radio Group -->
+<div class="form-group">
+<label class="label-block">Gender <span class="req">*</span></label>
+<div class="radio-group">
+<label class="radio-container">
+<input name="gender" required="" type="radio" value="Male"/>
+<span class="custom-radio"></span>
+                                        Male
+                                    </label>
+<label class="radio-container">
+<input name="gender" type="radio" value="Female"/>
+<span class="custom-radio"></span>
+                                        Female
+                                    </label>
+<label class="radio-container">
+<input name="gender" type="radio" value="Other"/>
+<span class="custom-radio"></span>
+                                        Other
+                                    </label>
+</div>
+<span class="field-error"></span>
+</div>
+<!-- Terms and Conditions Checkbox -->
+<div class="form-group">
+<label class="checkbox-container">
+<input id="reg-terms" name="terms" required="" type="checkbox"/>
+<span class="custom-checkbox"></span>
+                                    I agree to the Terms and Conditions of Game Zone.
+                                </label>
+<span class="field-error"></span>
+</div>
+<button class="btn btn-secondary btn-block" type="submit">
+<span>Complete Registration</span> ⚡
+                            </button>
+</form>
+</div>
+</div>
+</div>
+</section>
+</main>
+<script src="script.js"></script>
+<script src="auth.js"></script>
+</body>
+</html>

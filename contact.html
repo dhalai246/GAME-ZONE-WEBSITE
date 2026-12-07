@@ -1,0 +1,177 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Contact | GAME ZONE 🎮</title>
+<!-- Google Fonts: Orbitron for gaming titles & Rajdhani for body text -->
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@500;700;900&amp;family=Rajdhani:wght@500;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="style.css" rel="stylesheet"/>
+</head>
+<body>
+<!-- ==============================================
+         1. HEADER & NAVIGATION BAR
+    =============================================== -->
+<header class="header">
+<div class="nav-container">
+<a class="logo" href="home.html">
+<span class="logo-icon">🎮</span>
+<span class="logo-text">GAME<span class="neon-highlight">ZONE</span></span>
+</a>
+<!-- Interactive Navigation Bar -->
+<nav class="navbar" id="primary-navbar">
+<ul class="nav-menu">
+<li><a class="nav-link" href="home.html">Home</a></li>
+<li><a class="nav-link" href="about.html">About</a></li>
+<li><a class="nav-link" href="divisions.html">Divisions</a></li>
+<li><a class="nav-link" href="games.html">Games</a></li>
+<li><a class="nav-link" href="gallery.html">Gallery</a></li>
+<li><a class="nav-link active" href="contact.html">Contact</a></li>
+<li><a class="nav-btn nav-btn-outline" href="login.html">Login</a></li>
+<li><a class="nav-btn nav-btn-solid" href="register.html">Register</a></li>
+</ul>
+</nav>
+<div class="nav-actions">
+<button aria-label="Search Game Zone" class="nav-util-btn" id="search-open-btn" type="button">
+<span>🔍</span><span class="nav-util-label">Search</span>
+</button>
+<button aria-label="Toggle Light/Dark Mode" aria-pressed="false" class="nav-util-btn" id="theme-toggle" type="button">
+<span class="theme-icon">☀️</span><span class="nav-util-label">Light</span>
+</button>
+<button aria-controls="primary-navbar" aria-expanded="false" aria-label="Toggle Navigation Menu" class="nav-toggle-btn" id="nav-toggle-btn" type="button">
+<span></span>
+<span></span>
+<span></span>
+</button>
+</div>
+</div>
+</header>
+<main>
+<!-- ==============================================
+             7. CONTACT SECTION
+        =============================================== -->
+<section class="section contact-section" id="contact">
+<div class="container">
+<div class="section-header">
+<span class="section-tag">GET IN TOUCH</span>
+<h2 class="section-title">CONTACT <span class="neon-cyan">GAME ZONE</span></h2>
+<div class="title-bar cyan-bar"></div>
+<p class="section-desc">
+                        Have feedback, game recommendations, or partnership inquiries? Send us a message!
+                    </p>
+</div>
+<div class="contact-wrapper">
+<!-- Contact Info Panel -->
+<div class="contact-info-card">
+<h3>Let's Connect</h3>
+<p>We are always eager to hear from players, developers, and esports teams.</p>
+<div class="info-item">
+<div class="info-icon">📍</div>
+<div class="info-detail">
+<strong>Headquarters</strong>
+<span>Cyber City, Zone 404, Level 99</span>
+</div>
+</div>
+<div class="info-item">
+<div class="info-icon">✉️</div>
+<div class="info-detail">
+<strong>Email Support</strong>
+<span>support@gamezone.gg</span>
+</div>
+</div>
+<div class="info-item">
+<div class="info-icon">⚡</div>
+<div class="info-detail">
+<strong>Response Time</strong>
+<span>Within 24 Hours (Fast Support)</span>
+</div>
+</div>
+<div class="info-badge-box">
+<span>🎮 Available for 24/7 Community Discord Discussions</span>
+</div>
+</div>
+<!-- Contact Form -->
+<div class="contact-form-card">
+<form action="contact.html" class="gaming-form" id="contact-form" method="post" novalidate="">
+<div aria-live="polite" class="auth-status-banner" id="contact-status" role="status"></div>
+<div class="form-group">
+<label for="contact-name">Full Name <span class="req">*</span></label>
+<input class="form-control" id="contact-name" name="name" placeholder="Enter your name" required="" type="text"/>
+<span class="field-error"></span>
+</div>
+<div class="form-row">
+<div class="form-group">
+<label for="contact-email">Email Address <span class="req">*</span></label>
+<input class="form-control" id="contact-email" name="email" placeholder="Enter your email" required="" type="email"/>
+<span class="field-error"></span>
+</div>
+<div class="form-group">
+<label for="contact-mobile">Mobile Number <span class="req">*</span></label>
+<input class="form-control" id="contact-mobile" name="mobile" placeholder="e.g. +1 555 123 4567" required="" type="tel"/>
+<span class="field-error"></span>
+</div>
+</div>
+<div class="form-group">
+<label for="contact-subject">Subject <span class="req">*</span></label>
+<input class="form-control" id="contact-subject" name="subject" placeholder="Enter subject" required="" type="text"/>
+<span class="field-error"></span>
+</div>
+<div class="form-group">
+<label for="contact-message">Message <span class="req">*</span></label>
+<textarea class="form-control" id="contact-message" name="message" placeholder="Write your message" required="" rows="5"></textarea>
+<span class="field-error"></span>
+</div>
+<button class="btn btn-primary btn-block" type="submit">
+<span>Send Message</span> 🚀
+                            </button>
+</form>
+</div>
+</div>
+</div>
+</section>
+</main>
+<!-- ==============================================
+         10. FOOTER
+    =============================================== -->
+<footer class="footer">
+<div class="container footer-content">
+<div class="footer-brand">
+<a class="logo" href="home.html">
+<span class="logo-icon">🎮</span>
+<span class="logo-text">GAME<span class="neon-highlight">ZONE</span></span>
+</a>
+<p class="footer-tagline">Play. Explore. Compete.</p>
+<p class="footer-subtext">The ultimate digital destination for all gamers.</p>
+</div>
+<div class="footer-nav">
+<h4 class="footer-heading">Quick Links</h4>
+<ul class="footer-links">
+<li><a href="home.html">Home</a></li>
+<li><a href="about.html">About</a></li>
+<li><a href="divisions.html">Divisions</a></li>
+<li><a href="games.html">Games</a></li>
+<li><a href="gallery.html">Gallery</a></li>
+<li><a href="contact.html">Contact</a></li>
+</ul>
+</div>
+<div class="footer-project-info">
+<h4 class="footer-heading">Project Submission</h4>
+<p class="project-tag">Designed for Website Development Project</p>
+<p class="tech-spec">Built with <strong>HTML5, CSS3 &amp; JavaScript</strong></p>
+<div class="footer-status">
+<span class="status-indicator"></span> Interactive JS Enabled
+                </div>
+</div>
+</div>
+<div class="footer-bottom">
+<div class="container bottom-flex">
+<p class="copyright">© 2026 Game Zone. All Rights Reserved.</p>
+<p class="footer-note">Designed with ❤️ for Web Development Practical &amp; Assignment</p>
+</div>
+</div>
+</footer>
+<script src="script.js"></script>
+</body>
+</html>

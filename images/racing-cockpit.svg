@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 400" width="100%" height="100%">
+  <defs>
+    <linearGradient id="rc-bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#1c0707"/>
+      <stop offset="50%" stop-color="#380e0e"/>
+      <stop offset="100%" stop-color="#0f0202"/>
+    </linearGradient>
+  </defs>
+  <rect width="600" height="400" fill="url(#rc-bg)"/>
+  <circle cx="300" cy="155" r="75" fill="none" stroke="#fcee0a" stroke-width="10"/>
+  <circle cx="300" cy="155" r="24" fill="#181818" stroke="#00ffff" stroke-width="3"/>
+  <line x1="225" y1="155" x2="276" y2="155" stroke="#00ffff" stroke-width="5"/>
+  <line x1="324" y1="155" x2="375" y2="155" stroke="#00ffff" stroke-width="5"/>
+  <line x1="300" y1="179" x2="300" y2="230" stroke="#00ffff" stroke-width="5"/>
+  <rect x="150" y="325" width="300" height="50" rx="10" fill="rgba(28,7,7,0.9)" stroke="#fcee0a" stroke-width="2"/>
+  <text x="300" y="352" font-family="'Orbitron', sans-serif" font-size="18" font-weight="900" fill="#ffffff" text-anchor="middle" letter-spacing="2">SIM RACING COCKPIT</text>
+  <text x="300" y="368" font-family="'Rajdhani', sans-serif" font-size="13" font-weight="700" fill="#fcee0a" text-anchor="middle" letter-spacing="3">FORCE FEEDBACK SIMULATION</text>
+</svg>

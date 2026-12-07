@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Login | GAME ZONE 🎮</title>
+<!-- Google Fonts: Orbitron for gaming titles & Rajdhani for body text -->
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@500;700;900&amp;family=Rajdhani:wght@500;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="style.css" rel="stylesheet"/>
+</head>
+<body>
+<button aria-label="Toggle Light/Dark Mode" aria-pressed="false" class="nav-util-btn floating-theme-toggle js-theme-toggle" id="theme-toggle" type="button">
+<span class="theme-icon">☀️</span><span class="nav-util-label">Light</span>
+</button>
+<main>
+<!-- ==============================================
+             8. AUTH SECTION: LOGIN
+        =============================================== -->
+<section class="section auth-section auth-page">
+<div class="container">
+<div class="auth-single">
+<!-- 8. LOGIN SECTION -->
+<div class="auth-card" id="login">
+<div class="auth-header">
+<span class="auth-icon">🔐</span>
+<h2 class="auth-title">LOGIN TO <span class="neon-cyan">GAME ZONE</span></h2>
+<p class="auth-subtitle">Welcome back, Gamer! Ready to continue?</p>
+</div>
+<form action="home.html" class="auth-form" id="login-form" method="post" novalidate="">
+<div aria-live="polite" class="auth-status-banner" id="login-status" role="status"></div>
+<div class="form-group">
+<label for="login-user">Username or Email <span class="req">*</span></label>
+<input class="form-control" id="login-user" name="login_user" placeholder="Enter username or email" required="" type="text"/>
+<span class="field-error"></span>
+</div>
+<div class="form-group">
+<label for="login-pass">Password <span class="req">*</span></label>
+<div class="input-wrapper">
+<input class="form-control" id="login-pass" name="login_pass" placeholder="Enter your password" required="" type="password"/>
+<button aria-label="Show password" class="toggle-password" data-target="login-pass" type="button">👁️</button>
+</div>
+<span class="field-error"></span>
+</div>
+<div class="form-options">
+<label class="checkbox-container">
+<input id="login-remember" name="remember" type="checkbox"/>
+<span class="custom-checkbox"></span>
+                                    Remember Me
+                                </label>
+<a class="auth-helper-link" href="contact.html">Forgot?</a>
+</div>
+<button class="btn btn-primary btn-block" type="submit">
+<span>Log In Now</span> 🎮
+                            </button>
+<div class="auth-footer-text">
+                                Don't have an account? <a class="link-highlight" href="register.html">Register Now</a>
+</div>
+</form>
+</div>
+</div>
+</div>
+</section>
+</main>
+<script src="script.js"></script>
+<script src="auth.js"></script>
+</body>
+</html>

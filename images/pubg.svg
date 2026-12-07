@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 400" width="100%" height="100%">
+  <defs>
+    <linearGradient id="pubg-bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#191004"/>
+      <stop offset="50%" stop-color="#302008"/>
+      <stop offset="100%" stop-color="#140c03"/>
+    </linearGradient>
+  </defs>
+  <rect width="600" height="400" fill="url(#pubg-bg)"/>
+
+  <!-- Military Camo Lines & Danger Crossings -->
+  <g stroke="rgba(252, 238, 10, 0.15)" stroke-width="2">
+    <line x1="0" y1="0" x2="600" y2="400"/>
+    <line x1="600" y1="0" x2="0" y2="400"/>
+    <circle cx="300" cy="160" r="120" fill="none"/>
+    <circle cx="300" cy="160" r="90" fill="none"/>
+  </g>
+
+  <!-- Large Tactical Crosshair / Scope -->
+  <g transform="translate(300, 155)">
+    <circle cx="0" cy="0" r="70" fill="rgba(20, 15, 5, 0.6)" stroke="#fcee0a" stroke-width="3"/>
+    <circle cx="0" cy="0" r="35" fill="none" stroke="#fcee0a" stroke-width="1.5" stroke-dasharray="4,4"/>
+    <circle cx="0" cy="0" r="5" fill="#fcee0a"/>
+    <line x1="-90" y1="0" x2="-20" y2="0" stroke="#fcee0a" stroke-width="3"/>
+    <line x1="20" y1="0" x2="90" y2="0" stroke="#fcee0a" stroke-width="3"/>
+    <line x1="0" y1="-90" x2="0" y2="-20" stroke="#fcee0a" stroke-width="3"/>
+    <line x1="0" y1="20" x2="0" y2="90" stroke="#fcee0a" stroke-width="3"/>
+    <!-- Range Finder markings -->
+    <line x1="-15" y1="20" x2="15" y2="20" stroke="#fcee0a" stroke-width="1.5"/>
+    <line x1="-10" y1="35" x2="10" y2="35" stroke="#fcee0a" stroke-width="1.5"/>
+    <line x1="-6" y1="50" x2="6" y2="50" stroke="#fcee0a" stroke-width="1.5"/>
+  </g>
+
+  <!-- Level 3 Helmet Silhouette representation -->
+  <path d="M 270 120 C 270 95 330 95 330 120 L 335 145 C 335 155 330 165 300 165 C 270 165 265 155 265 145 Z" fill="none" stroke="#fcee0a" stroke-width="2" opacity="0.6"/>
+
+  <!-- Category Badge -->
+  <rect x="24" y="24" width="90" height="28" rx="6" fill="rgba(0, 255, 255, 0.9)"/>
+  <text x="69" y="43" font-family="'Orbitron', sans-serif" font-size="12" font-weight="900" fill="#000000" text-anchor="middle" letter-spacing="1">ACTION</text>
+
+  <!-- Main Game Branding -->
+  <rect x="140" y="325" width="320" height="52" rx="10" fill="rgba(25, 16, 5, 0.9)" stroke="#fcee0a" stroke-width="2"/>
+  <text x="300" y="352" font-family="'Orbitron', sans-serif" font-size="20" font-weight="900" fill="#fcee0a" text-anchor="middle" letter-spacing="2">PUBG: BATTLEGROUNDS</text>
+  <text x="300" y="369" font-family="'Rajdhani', sans-serif" font-size="13" font-weight="700" fill="#ffffff" text-anchor="middle" letter-spacing="3">WINNER WINNER CHICKEN DINNER</text>
+</svg>
